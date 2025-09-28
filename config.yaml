@@ -1,0 +1,30 @@
+# RAG Assistant Configuration
+
+# LLM Mode: "gemini" or "ollama"
+llm_mode: "gemini"
+
+# Gemini Configuration
+gemini:
+  api_key: ""  # Set your Google API key here or use GOOGLE_API_KEY env var
+  model: "gemini-2.5-pro"
+
+# Ollama Configuration
+ollama:
+  base_url: "http://localhost:11434"
+  model: "mistral:7b"  # or "llama3:8b"
+
+# Embedding Configuration
+embeddings:
+  model: "all-MiniLM-L6-v2"  # SentenceTransformers model
+  chunk_size: 1000
+  chunk_overlap: 200
+
+# Vector Database Configuration
+chroma:
+  persist_directory: "./chroma_db"
+  collection_name: "rag_documents"
+
+# Retrieval Configuration
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.7

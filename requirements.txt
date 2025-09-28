@@ -1,0 +1,18 @@
+# Core dependencies
+streamlit>=1.28.0
+PyPDF2>=3.0.1
+sentence-transformers>=2.2.2
+chromadb>=0.4.15
+pyyaml>=6.0.1
+requests>=2.31.0
+
+# Google Generative AI (for Gemini Pro)
+google-generativeai>=0.3.0
+
+# Additional dependencies for better functionality
+numpy>=1.24.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+
+# Optional: For better PDF processing
+pymupdf>=1.23.0
